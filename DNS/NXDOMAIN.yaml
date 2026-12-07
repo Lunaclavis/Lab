@@ -1,0 +1,19 @@
+payload:
+# Reserved
+  - '+.alt'
+  - '+.test'
+  - '+.example'
+  - '+.example.com'
+  - '+.example.net'
+  - '+.example.org'
+  - '+.invalid'
+  - '+.onion'
+  - '+.resolver.arpa'
+  - '+.service.arpa'
+  - '+.eap.arpa'
+  - '+.6tisch.arpa'
+
+# 补充
+  - 'use-application-dns.net'
+  - '+.28.in-addr.arpa'
+  - '+.0.8.0.1.0.0.0.0.2.0.0.0.1.0.0.2.ip6.arpa'
